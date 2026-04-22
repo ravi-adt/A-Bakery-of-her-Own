@@ -1,0 +1,15 @@
+{
+  "reasoning": "The page shows one continuous reading passage with a single illustration. There are no activity instructions, no questions, no answer choices, no blanks, and no separate visually divided tasks. So the whole page should remain as one section. The content type is text with exactly one image: 1 text group and 1 image.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg011_gp001",
+        "pg011_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 10
+    }
+  ]
+}

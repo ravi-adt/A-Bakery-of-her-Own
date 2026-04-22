@@ -1,0 +1,9 @@
+{
+  "images": [
+    {
+      "image_id": "pg015_im001",
+      "reasoning": "The image is a sponsor/logo graphic showing the HSBC logo with the text 'Principal sponsor' and 'Generously supported by HSBC.' It is clean and complete, but it is primarily a branding element rather than educational content, diagrammatic content, or an informative illustration. Based on the criteria, this is closer to a decorative/purely informational page element than a meaningful textbook image.",
+      "is_meaningful": false
+    }
+  ]
+}

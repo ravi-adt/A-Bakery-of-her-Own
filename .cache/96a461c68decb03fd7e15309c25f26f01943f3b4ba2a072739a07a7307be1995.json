@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg001_im001",
+      "reasoning": "The image shows the story’s main cover illustration: a smiling girl in a red dress holds two pastries while standing in front of a small bakery. The bakery has a red-and-white striped awning, steps, shelves of baked goods visible through the window, a planter, and a palm tree behind it. A concise caption should mention the girl, the pastries, and the bakery setting.",
+      "caption": "A smiling girl holds pastries outside a small bakery with a red-and-white striped awning, shelves of baked goods, and a palm tree behind it."
+    },
+    {
+      "image_id": "pg001_im002",
+      "reasoning": "This image is a publisher or program logo rather than a scene from the story. It contains the words 'Let’s Read' with an elephant emerging from a green open book, and below that the text 'The Asia Foundation' with its emblem. The caption should identify the logo and key visual elements clearly.",
+      "caption": "The Let’s Read logo with an elephant rising from a green open book above the words 'The Asia Foundation.'"
+    }
+  ]
+}

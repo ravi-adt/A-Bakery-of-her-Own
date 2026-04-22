@@ -1,0 +1,9 @@
+{
+  "images": [
+    {
+      "image_id": "pg012_im001",
+      "reasoning": "The image is a complete illustration showing three people from behind looking at a bakery storefront. It contains distinct objects and educational/narrative content: the shop sign, shelves with baked goods, the building, and the people embracing. It is not an awkward crop, not just decoration, and not just text. It clearly supports the textbook story about opening a bakery.",
+      "is_meaningful": true
+    }
+  ]
+}

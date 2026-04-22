@@ -1,0 +1,17 @@
+{
+  "reasoning": "The page contains a single continuous reading passage with one supporting illustration area. There are no activity instructions, no questions, no answer choices, no blanks, and no separate exercises, so the default rule applies and the page should stay as one section. Visually, the page shows one block of narrative text near the bottom and illustrations at the top (Aisha thinking and a bank scene), which together form one coherent reading section. The text group pg009_gp001 is just stray markup text and belongs with the same passage content; pg009_gp002 is text inside the illustration ('BANK') and pg009_gp003 is the main paragraph. There is one image entry total, so this is best classified as text with a single image. The visible page number is 8.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg009_gp001",
+        "pg009_gp002",
+        "pg009_gp003",
+        "pg009_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 8
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "reasoning": "The page is almost entirely an illustration with no visible textual content except the page number centered at the bottom. No other readable text appears within the image.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "7"
+        }
+      ]
+    }
+  ]
+}

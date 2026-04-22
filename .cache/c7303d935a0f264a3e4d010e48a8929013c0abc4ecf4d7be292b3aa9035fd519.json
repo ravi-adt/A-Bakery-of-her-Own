@@ -1,0 +1,15 @@
+{
+  "reasoning": "The page contains one continuous reading passage and one supporting illustration. There are no instructions asking the learner to answer, choose, match, sort, fill blanks, or complete any task, so this is not an activity page. Visually, the page shows 1 paragraph of text and 1 image that illustrates the scenario described in the text. Because there is only a single reading unit on the page, it should remain as one section.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg003_gp001",
+        "pg003_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "images": [
+    {
+      "image_id": "pg010_im001",
+      "reasoning": "The image is a clear, complete illustration showing a bank-related scene with multiple distinct elements: teller windows, seated customers, a bank building labeled 'BANK,' vehicles, and people. It conveys meaningful educational content about visiting or using a bank, rather than being decorative, cropped background, or text-only.",
+      "is_meaningful": true
+    }
+  ]
+}

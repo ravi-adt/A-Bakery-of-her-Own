@@ -1,0 +1,35 @@
+{
+  "reasoning": "The page contains one main body text block and a page number at the bottom. The visible text in the image includes literal HTML-like span tags, so they are extracted exactly as shown. No other readable text appears in the illustrations.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”font-size:19px”>Zara, Aisha’s classmate, always has the money to buy as much delicious food as she wants."
+        },
+        {
+          "text_type": "section_text",
+          "text": "During lunch, she buys all the tasty food she wants without a thought to the price."
+        },
+        {
+          "text_type": "section_text",
+          "text": "And sometimes, when she cannot finish the food she buys, she throws the leftovers away."
+        },
+        {
+          "text_type": "section_text",
+          "text": "(Oh no!)</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "reasoning": "I extracted all visible text from the page image in reading order. The page contains one image with the overlaid word on the building, one paragraph of body text, and a page number at the bottom. I did not include the HTML-like OCR wrapper text because it is not part of the actual printed page content in the image.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "1"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "2"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "BANK"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "When Aisha goes to the bank, it turns out to be a very different place compared to a bakery."
+        },
+        {
+          "text_type": "section_text",
+          "text": "However, like the bakery, the bank also seems to have kind, friendly people."
+        },
+        {
+          "text_type": "section_text",
+          "text": "To encourage her to save, the bank even gives Aisha a gift: a beautiful new jar to save money."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "9"
+        }
+      ]
+    }
+  ]
+}

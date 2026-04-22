@@ -1,0 +1,15 @@
+{
+  "reasoning": "This page contains a single continuous reading passage and one supporting illustration. There are no instructions, no questions, and no learner task shown, so it is not an activity page. The visual layout shows one image at the top and one paragraph of text below it, forming one coherent reading section. Therefore, the whole page should remain as a single section. The visible page number is 13.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg014_gp001",
+        "pg014_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 13
+    }
+  ]
+}

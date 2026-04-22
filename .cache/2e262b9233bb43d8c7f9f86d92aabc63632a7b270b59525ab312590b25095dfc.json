@@ -1,0 +1,35 @@
+{
+  "reasoning": "I extracted all visible text in reading order. The page contains a main body paragraph, a footnote-style explanatory sentence, and a page number at the bottom. There is no visible text inside the illustration.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "Twelve-year-old Aisha loves pastries."
+        },
+        {
+          "text_type": "section_text",
+          "text": "There is a bakery in Aisha’s school."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Aisha always buys cheap items from this bakery because she cannot buy the more expensive pastries with the 20<space> Rufiyaa* she gets for lunch."
+        },
+        {
+          "text_type": "section_text",
+          "text": "*Rufiyaa is the name of the currency used in the Maldives."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "1"
+        }
+      ]
+    }
+  ]
+}

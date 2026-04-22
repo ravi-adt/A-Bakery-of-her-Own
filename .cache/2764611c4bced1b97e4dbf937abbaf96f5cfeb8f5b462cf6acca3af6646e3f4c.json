@@ -1,0 +1,16 @@
+{
+  "reasoning": "This page is the book’s front cover: it shows the title, author/illustrator names, one large cover illustration, and publisher/series branding at the bottom. There are no activities, no questions, and no need to split the page. All listed parts belong together as a single cover section.",
+  "sections": [
+    {
+      "section_type": "front_cover",
+      "part_ids": [
+        "pg001_gp001",
+        "pg001_gp002",
+        "pg001_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null
+    }
+  ]
+}

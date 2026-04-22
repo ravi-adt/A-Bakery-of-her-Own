@@ -1,0 +1,48 @@
+{
+  "reasoning": "I extracted all visible text from the page in reading order. The page includes an illustration with a bakery sign in Dhivehi script, a visible HTML-like OCR artifact block rendered as text, and the page number at the bottom. I preserved the visible text exactly as shown where possible, including the malformed span markup and <space> token because they are visibly printed on the page image.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "އައިޝާ ބޭކަރީ"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "<span style=”color: rgb(0,0,0);font-size: 19px"
+        },
+        {
+          "text_type": "other",
+          "text": "”>After thoughtfully and patiently saving money for five years, Aisha has saved thirty thousand Rufiyaa."
+        },
+        {
+          "text_type": "other",
+          "text": "So, she buys a few tables and chairs and starts the work of setting up her bakery."
+        },
+        {
+          "text_type": "other",
+          "text": "And at the age of only 17<space> years old, Aisha opens her own small bakery."
+        },
+        {
+          "text_type": "other",
+          "text": "Looking at the words, “Aisha’s Bakery,” with her mother and father, Aisha smiles.</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "reasoning": "This page should stay as a single section. It contains one continuous reading passage and one supporting illustration, with no learner instructions, no questions, and no separate activities. The visual layout shows a single image at the top and one paragraph below it. Therefore this is a reading section with text plus exactly one image.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg002_im001",
+        "pg002_gp001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 1
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reasoning": "The page contains one visible body-text block rendered as literal HTML-like text near the bottom of the page, plus a page number at the bottom center. The illustration contains no legible embedded text. I preserved the visible text exactly as shown on the page image, including the malformed HTML markup and line-break-merged prose.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "<span style=”font-size: 19px;color: rgb(0,0,0)”>Aisha keeps working hard to make her dream a reality. She keeps saving money and seeking out the best recipes, testing and tasting them carefully. By reading cookbooks and watching instructional videos, she works to perfect her cupcakes and doughnuts.</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "10"
+        }
+      ]
+    }
+  ]
+}

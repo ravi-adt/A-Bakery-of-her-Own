@@ -1,0 +1,15 @@
+{
+  "reasoning": "The page contains one continuous reading passage and one supporting illustration. There are no activity instructions, no questions, no answer options, and no multiple separate tasks to split. Visually, the layout shows a single image at the top and a single paragraph below it, both about Aisha learning baking skills. Therefore the whole page should remain as one section classified as text with a single image. The visible page number is 5.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg006_im001",
+        "pg006_gp001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 5
+    }
+  ]
+}

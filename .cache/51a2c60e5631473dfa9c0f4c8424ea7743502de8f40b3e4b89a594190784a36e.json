@@ -1,0 +1,15 @@
+{
+  "reasoning": "This page has one continuous reading passage and one supporting illustration. There are no activity instructions, no questions, and no multiple separate tasks, so it should remain a single section. The visual layout shows a single paragraph at the bottom and one image of money notes and a jar above it. Therefore this is a reading section with text plus exactly one image.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg007_gp001",
+        "pg007_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 6
+    }
+  ]
+}

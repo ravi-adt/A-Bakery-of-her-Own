@@ -1,0 +1,31 @@
+{
+  "reasoning": "I extracted all visible text from the page in reading order. The main visible content is a paragraph of narrative text and a page number at the bottom. I preserved the literal visible text exactly as shown in the image, including the HTML-like span tags and the token '10<space>' because they are visibly printed on the page image.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”font-size: 19px”>And most importantly she continues putting the 10<space> Rufiyaa she saves into the money jar every day."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Even though the jar does not seem to have much money at the start, Aisha manages to save three thousand rufiyaa within one year."
+        },
+        {
+          "text_type": "section_text",
+          "text": "So, Aisha has to get a bigger jar. </span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "6"
+        }
+      ]
+    }
+  ]
+}

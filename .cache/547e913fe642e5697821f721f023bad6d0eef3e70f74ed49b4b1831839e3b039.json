@@ -1,0 +1,35 @@
+{
+  "reasoning": "I extracted all visible text from the cover page in top-to-bottom reading order. The page contains a cover illustration with no visible overlaid text, followed by the book title, author, illustrator/second contributor name, and publisher/series branding at the bottom.",
+  "groups": [
+    {
+      "group_type": "heading",
+      "texts": [
+        {
+          "text_type": "book_title",
+          "text": "A Bakery of Her Own"
+        },
+        {
+          "text_type": "book_author",
+          "text": "Majdha Ali"
+        },
+        {
+          "text_type": "book_author",
+          "text": "Ali Bunyamin Abdulla"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Let’s Read"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "The Asia Foundation"
+        }
+      ]
+    }
+  ]
+}

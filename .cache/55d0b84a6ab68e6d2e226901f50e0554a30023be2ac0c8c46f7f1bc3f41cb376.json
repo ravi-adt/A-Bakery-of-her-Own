@@ -1,0 +1,65 @@
+{
+  "reasoning": "I extracted all visible text in reading order from the page image, including the overlaid HTML-like span text, the narrative text, the image text on the building, and the page number. I grouped the image label separately from the main paragraph and included the footer page number.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "<span style=”color: rgb(0,0,0);font-size: 19px"
+        },
+        {
+          "text_type": "other",
+          "text": "”>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "BANK"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "“Can I really open a bakery?”"
+        },
+        {
+          "text_type": "section_text",
+          "text": "This question starts popping into Aisha’s mind."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Aisha now needs to find a new way to save money."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She needs to open an account in the bank and deposit money there."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Aisha has never been to a bank before, but she gathers her courage and decides to go to the bank with her mother."
+        },
+        {
+          "text_type": "other",
+          "text": "</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "8"
+        }
+      ]
+    }
+  ]
+}

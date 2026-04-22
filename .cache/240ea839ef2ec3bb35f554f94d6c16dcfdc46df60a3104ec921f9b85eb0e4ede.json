@@ -1,0 +1,31 @@
+{
+  "reasoning": "The page is mostly blank except for a centered sponsor logo block with accompanying text and a page number at the bottom. I extracted all visible text in reading order and classified the logo-adjacent text as image-associated/overlay text, with the bottom number as the page number.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_associated_text",
+          "text": "Principal sponsor"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "HSBC"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "Generously supported by HSBC"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "14"
+        }
+      ]
+    }
+  ]
+}

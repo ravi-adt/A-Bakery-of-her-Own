@@ -1,0 +1,16 @@
+{
+  "reasoning": "This page is a simple reading page, not an activity. It has one continuous paragraph of story text and one supporting illustration. There are no instructions, no questions, no answer choices, and no multiple separate tasks, so the default rule applies and the whole page stays as a single section. The small text label \"Rice flour\" belongs to the illustrated scene, and the page includes exactly one image overall. Therefore the page is best classified as a single text-with-one-image reading section. The visible page number is 4.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg005_gp001",
+        "pg005_gp002",
+        "pg005_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 4
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "captions": [
+    {
+      "image_id": "pg015_im001_crop1",
+      "reasoning": "The cropped image shows the HSBC logo with accompanying sponsor text. The main readable text is \"Principal sponsor HSBC,\" and below it in smaller text is \"Generously supported by HSBC.\" A concise caption should identify the logo and the sponsorship wording.",
+      "caption": "HSBC logo with the text “Principal sponsor HSBC” and “Generously supported by HSBC.”"
+    }
+  ]
+}

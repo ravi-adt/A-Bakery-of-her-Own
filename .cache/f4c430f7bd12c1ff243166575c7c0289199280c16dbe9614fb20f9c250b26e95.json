@@ -1,0 +1,287 @@
+{
+  "reasoning": "I selected words that are useful for understanding the story and for building everyday academic vocabulary about money, food, and effort. I avoided names and very simple words that most learners likely already know. I also included clear, simple definitions and common word-form variations.",
+  "items": [
+    {
+      "word": "bakery",
+      "definition": "a place where bread, cakes, and other baked foods are made or sold",
+      "variations": [
+        "bakeries"
+      ],
+      "emojis": [
+        "🍞",
+        "🧁"
+      ]
+    },
+    {
+      "word": "pastry",
+      "definition": "a sweet baked food, such as a pie, cake, or similar treat",
+      "variations": [
+        "pastries"
+      ],
+      "emojis": [
+        "🥐",
+        "🧁"
+      ]
+    },
+    {
+      "word": "expensive",
+      "definition": "costing a lot of money",
+      "variations": [
+        "more expensive",
+        "most expensive"
+      ],
+      "emojis": [
+        "💸",
+        "🛍️"
+      ]
+    },
+    {
+      "word": "leftovers",
+      "definition": "food that is not eaten and is left after a meal",
+      "variations": [
+        "leftover"
+      ],
+      "emojis": [
+        "🍽️",
+        "🥡"
+      ]
+    },
+    {
+      "word": "save",
+      "definition": "to keep money instead of spending it",
+      "variations": [
+        "saves",
+        "saved",
+        "saving",
+        "savings"
+      ],
+      "emojis": [
+        "💰",
+        "🏦"
+      ]
+    },
+    {
+      "word": "flour",
+      "definition": "a soft powder made from grains, used for baking",
+      "variations": [
+        "flours"
+      ],
+      "emojis": [
+        "🌾",
+        "🥣"
+      ]
+    },
+    {
+      "word": "relative",
+      "definition": "a person in your family",
+      "variations": [
+        "relatives"
+      ],
+      "emojis": [
+        "👨‍👩‍👧",
+        "❤️"
+      ]
+    },
+    {
+      "word": "neighbor",
+      "definition": "a person who lives near you",
+      "variations": [
+        "neighbors"
+      ],
+      "emojis": [
+        "🏠",
+        "👋"
+      ]
+    },
+    {
+      "word": "observe",
+      "definition": "to watch carefully in order to learn",
+      "variations": [
+        "observes",
+        "observed",
+        "observing"
+      ],
+      "emojis": [
+        "👀",
+        "📘"
+      ]
+    },
+    {
+      "word": "various",
+      "definition": "different kinds of things",
+      "variations": [],
+      "emojis": [
+        "🎨",
+        "🔢"
+      ]
+    },
+    {
+      "word": "icing",
+      "definition": "a sweet covering put on cakes and other baked foods",
+      "variations": [],
+      "emojis": [
+        "🎂",
+        "🍰"
+      ]
+    },
+    {
+      "word": "arranged",
+      "definition": "put in order or organized in a certain way",
+      "variations": [
+        "arrange",
+        "arranges",
+        "arranging",
+        "arrangement",
+        "arrangements"
+      ],
+      "emojis": [
+        "📦",
+        "✅"
+      ]
+    },
+    {
+      "word": "manage",
+      "definition": "to succeed in doing something, especially when it is difficult",
+      "variations": [
+        "manages",
+        "managed",
+        "managing"
+      ],
+      "emojis": [
+        "💪",
+        "🏁"
+      ]
+    },
+    {
+      "word": "within",
+      "definition": "before a certain amount of time ends",
+      "variations": [],
+      "emojis": [
+        "⏳",
+        "📅"
+      ]
+    },
+    {
+      "word": "account",
+      "definition": "a place in a bank where money is kept",
+      "variations": [
+        "accounts"
+      ],
+      "emojis": [
+        "🏦",
+        "💳"
+      ]
+    },
+    {
+      "word": "deposit",
+      "definition": "to put money into a bank account",
+      "variations": [
+        "deposits",
+        "deposited",
+        "depositing"
+      ],
+      "emojis": [
+        "💵",
+        "🏦"
+      ]
+    },
+    {
+      "word": "gather",
+      "definition": "to collect or bring together",
+      "variations": [
+        "gathers",
+        "gathered",
+        "gathering"
+      ],
+      "emojis": [
+        "🤲",
+        "📦"
+      ]
+    },
+    {
+      "word": "courage",
+      "definition": "the strength to do something even when you feel afraid",
+      "variations": [],
+      "emojis": [
+        "🦁",
+        "💪"
+      ]
+    },
+    {
+      "word": "encourage",
+      "definition": "to help someone feel confident or ready to do something",
+      "variations": [
+        "encourages",
+        "encouraged",
+        "encouraging",
+        "encouragement"
+      ],
+      "emojis": [
+        "👏",
+        "🌟"
+      ]
+    },
+    {
+      "word": "reality",
+      "definition": "something that is real and true, not just a dream or idea",
+      "variations": [],
+      "emojis": [
+        "🌍",
+        "✅"
+      ]
+    },
+    {
+      "word": "recipe",
+      "definition": "instructions for making a food or dish",
+      "variations": [
+        "recipes"
+      ],
+      "emojis": [
+        "📖",
+        "🍲"
+      ]
+    },
+    {
+      "word": "instructional",
+      "definition": "meant to teach or show how to do something",
+      "variations": [],
+      "emojis": [
+        "🎓",
+        "📹"
+      ]
+    },
+    {
+      "word": "perfect",
+      "definition": "to make something as good as possible",
+      "variations": [
+        "perfects",
+        "perfected",
+        "perfecting"
+      ],
+      "emojis": [
+        "✨",
+        "👌"
+      ]
+    },
+    {
+      "word": "cupcake",
+      "definition": "a small individual cake, often with icing on top",
+      "variations": [
+        "cupcakes"
+      ],
+      "emojis": [
+        "🧁"
+      ]
+    },
+    {
+      "word": "doughnut",
+      "definition": "a sweet fried cake, often shaped like a ring",
+      "variations": [
+        "doughnuts"
+      ],
+      "emojis": [
+        "🍩"
+      ]
+    }
+  ]
+}

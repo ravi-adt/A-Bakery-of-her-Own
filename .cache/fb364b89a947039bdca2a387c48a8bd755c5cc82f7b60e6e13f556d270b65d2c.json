@@ -1,0 +1,136 @@
+{
+  "reasoning": "I selected words that are useful for understanding the story and building vocabulary. I focused on meaningful nouns, verbs, and abstract words that learners may need help with, and I skipped names, credits, and publisher information that are not central to the story itself.",
+  "items": [
+    {
+      "word": "bakery",
+      "definition": "a place where bread, cakes, and pastries are made or sold",
+      "variations": [
+        "bakeries"
+      ],
+      "emojis": [
+        "🍞",
+        "🧁"
+      ]
+    },
+    {
+      "word": "pastries",
+      "definition": "sweet baked foods like pies, cakes, or buns",
+      "variations": [
+        "pastry",
+        "pastries"
+      ],
+      "emojis": [
+        "🥐",
+        "🧁"
+      ]
+    },
+    {
+      "word": "encouraging",
+      "definition": "giving support, hope, or confidence to someone",
+      "variations": [
+        "encourage",
+        "encourages",
+        "encouraged",
+        "encouraging",
+        "encouragement"
+      ],
+      "emojis": [
+        "👏",
+        "💛"
+      ]
+    },
+    {
+      "word": "customers",
+      "definition": "people who buy things from a shop or business",
+      "variations": [
+        "customer",
+        "customers"
+      ],
+      "emojis": [
+        "🛍️",
+        "🙂"
+      ]
+    },
+    {
+      "word": "queues",
+      "definition": "lines of people waiting for something",
+      "variations": [
+        "queue",
+        "queues"
+      ],
+      "emojis": [
+        "🚶",
+        "🚶‍♀️"
+      ]
+    },
+    {
+      "word": "patience",
+      "definition": "the ability to stay calm and wait without getting upset",
+      "variations": [
+        "patient",
+        "patiently",
+        "patience"
+      ],
+      "emojis": [
+        "⏳",
+        "🙂"
+      ]
+    },
+    {
+      "word": "perseverance",
+      "definition": "continuing to work hard even when something is difficult",
+      "variations": [
+        "persevere",
+        "perseveres",
+        "persevered",
+        "perseverance",
+        "persevering"
+      ],
+      "emojis": [
+        "💪",
+        "🌟"
+      ]
+    },
+    {
+      "word": "dream",
+      "definition": "something you strongly hope to do or have in the future",
+      "variations": [
+        "dream",
+        "dreams",
+        "dreamed",
+        "dreaming"
+      ],
+      "emojis": [
+        "✨",
+        "🌈"
+      ]
+    },
+    {
+      "word": "saving",
+      "definition": "keeping money instead of spending it",
+      "variations": [
+        "save",
+        "saves",
+        "saved",
+        "saving",
+        "savings"
+      ],
+      "emojis": [
+        "💰",
+        "🪙"
+      ]
+    },
+    {
+      "word": "favorite",
+      "definition": "liked more than others",
+      "variations": [
+        "favorite",
+        "favorites"
+      ],
+      "emojis": [
+        "❤️",
+        "⭐"
+      ]
+    }
+  ]
+}

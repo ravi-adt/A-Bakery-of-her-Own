@@ -1,0 +1,16 @@
+{
+  "reasoning": "The page contains one continuous reading passage with a single supporting illustration. There are no activity instructions, no questions, and no separate exercises to split. The visual layout shows one image at the top (the bakery scene) and text below, including the bakery sign/title and one paragraph of narrative. Therefore, the whole page should remain as one section classified as text with a single image. The visible page number is 11.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg012_im001",
+        "pg012_gp001",
+        "pg012_gp002"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 11
+    }
+  ]
+}

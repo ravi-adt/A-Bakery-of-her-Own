@@ -1,0 +1,31 @@
+{
+  "reasoning": "The page contains one main paragraph of narrative text and a page number at the bottom. The bakery sign in the illustration contains stylized script, but it is not legible enough to extract confidently from the image. The visible paragraph includes literal HTML-like span tags as printed text on the page image, so they are extracted exactly as shown.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”font-size: 19px”>Wow! Aisha’s bakery turns out to be the talk of the town and immediately becomes a favorite with her friends and neighbors."
+        },
+        {
+          "text_type": "section_text",
+          "text": "And the number of customers going to Aisha’s bakery grows to the extent that there are long queues every day."
+        },
+        {
+          "text_type": "section_text",
+          "text": "With her patience and perseverance, Aisha has made her dream come true.</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "13"
+        }
+      ]
+    }
+  ]
+}

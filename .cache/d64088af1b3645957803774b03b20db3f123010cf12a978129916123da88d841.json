@@ -1,0 +1,44 @@
+{
+  "reasoning": "I extracted all visible text from the page image in reading order. The page includes a main body paragraph containing visible HTML-like span tags as rendered text, plus a page number at the bottom. I also included the clearly legible labels embedded in the illustration ('Rice' and 'flour') as image-associated text.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_associated_text",
+          "text": "Rice"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "flour"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”font-size: 19px”>As the savings in the jar continue to grow, Aisha has a new idea."
+        },
+        {
+          "text_type": "section_text",
+          "text": "“If I open my own bakery, then I can eat delicious pastries whenever I want!"
+        },
+        {
+          "text_type": "section_text",
+          "text": "And I can also help my relatives, friends, and neighbors.”</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "reasoning": "The provided headings consist of a book title followed by a single internal heading. The book title functions as the top-level division, and the subsequent heading is best treated as a section within it. There are no additional headings to suggest deeper nesting.",
+  "entries": [
+    {
+      "title": "A Bakery of Her Own",
+      "level": 1,
+      "sectionId": "pg001_sec001"
+    },
+    {
+      "title": "Original Story",
+      "level": 2,
+      "sectionId": "pg016_sec001"
+    }
+  ]
+}

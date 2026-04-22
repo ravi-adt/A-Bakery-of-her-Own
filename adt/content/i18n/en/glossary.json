@@ -1,0 +1,310 @@
+{
+  "account": {
+    "word": "account",
+    "definition": "a place in a bank where money is kept",
+    "variations": [
+      "accounts"
+    ],
+    "emoji": "🏦💳"
+  },
+  "arranged": {
+    "word": "arranged",
+    "definition": "put in order or organized in a certain way",
+    "variations": [
+      "arrange",
+      "arranges",
+      "arranging",
+      "arrangement",
+      "arrangements"
+    ],
+    "emoji": "📦✅"
+  },
+  "bakery": {
+    "word": "bakery",
+    "definition": "a place where bread, cakes, and pastries are made or sold",
+    "variations": [
+      "bakeries"
+    ],
+    "emoji": "🍞🧁"
+  },
+  "courage": {
+    "word": "courage",
+    "definition": "the strength to do something even when you feel afraid",
+    "variations": [],
+    "emoji": "🦁💪"
+  },
+  "cupcake": {
+    "word": "cupcake",
+    "definition": "a small individual cake, often with icing on top",
+    "variations": [
+      "cupcakes"
+    ],
+    "emoji": "🧁"
+  },
+  "customers": {
+    "word": "customers",
+    "definition": "people who buy things from a shop or business",
+    "variations": [
+      "customer",
+      "customers"
+    ],
+    "emoji": "🛍️🙂"
+  },
+  "deposit": {
+    "word": "deposit",
+    "definition": "to put money into a bank account",
+    "variations": [
+      "deposits",
+      "deposited",
+      "depositing"
+    ],
+    "emoji": "💵🏦"
+  },
+  "doughnut": {
+    "word": "doughnut",
+    "definition": "a sweet fried cake, often shaped like a ring",
+    "variations": [
+      "doughnuts"
+    ],
+    "emoji": "🍩"
+  },
+  "dream": {
+    "word": "dream",
+    "definition": "something you strongly hope to do or have in the future",
+    "variations": [
+      "dream",
+      "dreams",
+      "dreamed",
+      "dreaming"
+    ],
+    "emoji": "✨🌈"
+  },
+  "encourage": {
+    "word": "encourage",
+    "definition": "to help someone feel confident or ready to do something",
+    "variations": [
+      "encourages",
+      "encouraged",
+      "encouraging",
+      "encouragement"
+    ],
+    "emoji": "👏🌟"
+  },
+  "encouraging": {
+    "word": "encouraging",
+    "definition": "giving support, hope, or confidence to someone",
+    "variations": [
+      "encourage",
+      "encourages",
+      "encouraged",
+      "encouraging",
+      "encouragement"
+    ],
+    "emoji": "👏💛"
+  },
+  "expensive": {
+    "word": "expensive",
+    "definition": "costing a lot of money",
+    "variations": [
+      "more expensive",
+      "most expensive"
+    ],
+    "emoji": "💸🛍️"
+  },
+  "favorite": {
+    "word": "favorite",
+    "definition": "liked more than others",
+    "variations": [
+      "favorite",
+      "favorites"
+    ],
+    "emoji": "❤️⭐"
+  },
+  "flour": {
+    "word": "flour",
+    "definition": "a soft powder made from grains, used for baking",
+    "variations": [
+      "flours"
+    ],
+    "emoji": "🌾🥣"
+  },
+  "gather": {
+    "word": "gather",
+    "definition": "to collect or bring together",
+    "variations": [
+      "gathers",
+      "gathered",
+      "gathering"
+    ],
+    "emoji": "🤲📦"
+  },
+  "icing": {
+    "word": "icing",
+    "definition": "a sweet covering put on cakes and other baked foods",
+    "variations": [],
+    "emoji": "🎂🍰"
+  },
+  "instructional": {
+    "word": "instructional",
+    "definition": "meant to teach or show how to do something",
+    "variations": [],
+    "emoji": "🎓📹"
+  },
+  "leftovers": {
+    "word": "leftovers",
+    "definition": "food that is not eaten and is left after a meal",
+    "variations": [
+      "leftover"
+    ],
+    "emoji": "🍽️🥡"
+  },
+  "manage": {
+    "word": "manage",
+    "definition": "to succeed in doing something, especially when it is difficult",
+    "variations": [
+      "manages",
+      "managed",
+      "managing"
+    ],
+    "emoji": "💪🏁"
+  },
+  "neighbor": {
+    "word": "neighbor",
+    "definition": "a person who lives near you",
+    "variations": [
+      "neighbors"
+    ],
+    "emoji": "🏠👋"
+  },
+  "observe": {
+    "word": "observe",
+    "definition": "to watch carefully in order to learn",
+    "variations": [
+      "observes",
+      "observed",
+      "observing"
+    ],
+    "emoji": "👀📘"
+  },
+  "pastries": {
+    "word": "pastries",
+    "definition": "sweet baked foods like pies, cakes, or buns",
+    "variations": [
+      "pastry",
+      "pastries"
+    ],
+    "emoji": "🥐🧁"
+  },
+  "pastry": {
+    "word": "pastry",
+    "definition": "a sweet baked food, such as a pie, cake, or similar treat",
+    "variations": [
+      "pastries"
+    ],
+    "emoji": "🥐🧁"
+  },
+  "patience": {
+    "word": "patience",
+    "definition": "the ability to stay calm and wait without getting upset",
+    "variations": [
+      "patient",
+      "patiently",
+      "patience"
+    ],
+    "emoji": "⏳🙂"
+  },
+  "perfect": {
+    "word": "perfect",
+    "definition": "to make something as good as possible",
+    "variations": [
+      "perfects",
+      "perfected",
+      "perfecting"
+    ],
+    "emoji": "✨👌"
+  },
+  "perseverance": {
+    "word": "perseverance",
+    "definition": "continuing to work hard even when something is difficult",
+    "variations": [
+      "persevere",
+      "perseveres",
+      "persevered",
+      "perseverance",
+      "persevering"
+    ],
+    "emoji": "💪🌟"
+  },
+  "queues": {
+    "word": "queues",
+    "definition": "lines of people waiting for something",
+    "variations": [
+      "queue",
+      "queues"
+    ],
+    "emoji": "🚶🚶‍♀️"
+  },
+  "reality": {
+    "word": "reality",
+    "definition": "something that is real and true, not just a dream or idea",
+    "variations": [],
+    "emoji": "🌍✅"
+  },
+  "recipe": {
+    "word": "recipe",
+    "definition": "instructions for making a food or dish",
+    "variations": [
+      "recipes"
+    ],
+    "emoji": "📖🍲"
+  },
+  "relative": {
+    "word": "relative",
+    "definition": "a person in your family",
+    "variations": [
+      "relatives"
+    ],
+    "emoji": "👨‍👩‍👧❤️"
+  },
+  "Rufiyaa": {
+    "word": "Rufiyaa",
+    "definition": "the money used in the Maldives",
+    "variations": [],
+    "emoji": "💵🇲🇻"
+  },
+  "save": {
+    "word": "save",
+    "definition": "to keep money instead of spending it",
+    "variations": [
+      "saves",
+      "saved",
+      "saving",
+      "savings"
+    ],
+    "emoji": "💰🏦"
+  },
+  "saving": {
+    "word": "saving",
+    "definition": "keeping money instead of spending it",
+    "variations": [
+      "save",
+      "saves",
+      "saved",
+      "saving",
+      "savings"
+    ],
+    "emoji": "💰🪙"
+  },
+  "various": {
+    "word": "various",
+    "definition": "different kinds of things",
+    "variations": [],
+    "emoji": "🎨🔢"
+  },
+  "within": {
+    "word": "within",
+    "definition": "before a certain amount of time ends",
+    "variations": [],
+    "emoji": "⏳📅"
+  }
+}

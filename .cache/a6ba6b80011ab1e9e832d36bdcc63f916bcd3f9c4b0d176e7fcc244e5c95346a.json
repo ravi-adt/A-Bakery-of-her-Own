@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg016_im001",
+      "reasoning": "The image shows the logo and name of The Asia Foundation. A concise caption should identify both the purple circular emblem and the organization name, since this is likely meaningful on the credits page.",
+      "caption": "The Asia Foundation logo above the words The Asia Foundation."
+    },
+    {
+      "image_id": "pg016_im002",
+      "reasoning": "The image is a Creative Commons license badge with the symbols for CC, attribution, and noncommercial use. The caption should name it clearly so a visually impaired reader understands it is a licensing mark.",
+      "caption": "Creative Commons BY-NC license icon with symbols for attribution and noncommercial use."
+    }
+  ]
+}

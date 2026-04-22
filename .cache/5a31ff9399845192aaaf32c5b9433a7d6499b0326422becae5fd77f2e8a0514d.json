@@ -1,0 +1,16 @@
+{
+  "reasoning": "The page contains a single continuous reading passage with one supporting illustration. There are no learner instructions, no questions, and no separate activities visible. The visual layout shows one large image at the top and one paragraph of body text below it. The small numeric text in the image area appears to be part of the illustration/signage rather than a separate task. Therefore, the whole page should remain as one section classified as text with a single image. The visible page number is 3.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg004_im001",
+        "pg004_gp001",
+        "pg004_gp002"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 3
+    }
+  ]
+}

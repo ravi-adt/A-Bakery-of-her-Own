@@ -1,0 +1,16 @@
+{
+  "reasoning": "The page contains one continuous reading passage with a single supporting illustration. There are no activity instructions, no questions, and no separate visually distinct tasks. The text group pg010_gp002 is a paragraph of narrative text, while pg010_gp001 contains small labels visible inside the illustration ('1 2 BANK'). The image pg010_im001 clearly belongs with this same reading content. Because this is a single reading section with text plus exactly one image, the whole page should remain as one section.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg010_gp001",
+        "pg010_gp002",
+        "pg010_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 9
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "reasoning": "I extracted all visible text from the page in reading order, using the image to correct OCR details. I included the overlaid organization name associated with the logo, the website URLs, the original story metadata, licensing text, and the visible text on the Creative Commons icon strip (CC, BY, NC).",
+  "groups": [
+    {
+      "group_type": "heading",
+      "texts": [
+        {
+          "text_type": "standalone_text",
+          "text": "Brought to you by"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "The Asia Foundation"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "Let’s Read is a program of The Asia Foundation that supports early reading skills and habits to develop our next generation of critical thinkers and creative innovators in Asia and the Pacific."
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "To read more books like this and get further information, visit: letsreadasia.org"
+        }
+      ]
+    },
+    {
+      "group_type": "heading",
+      "texts": [
+        {
+          "text_type": "section_heading",
+          "text": "Original Story"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_title",
+          "text": "A Bakery of Her Own."
+        },
+        {
+          "text_type": "book_author",
+          "text": "Author: Majdha Ali."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrator: Ali Bunyamin Abdulla."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Editor: Mohamed Qasim."
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Published by The Asia Foundation - Let’s Read, © The Asia Foundation - Let’s Read."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Released under CC-BY-NC-4.0."
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "This work is a modified version of the original story."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "@ The Asia Foundation, 2023."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Some rights reserved."
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Released under CC-BY-NC-4.0."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "CC"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "BY"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "NC"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "For full terms of use and attribution,"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Contributing translators: Hamdhaan A Ghani"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "reasoning": "The visible page contains one block of narrative text rendered with literal HTML-like span markup visible on the page, plus the page number at the bottom. There is no other visible text in the illustration itself.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”color: rgb(0,0,0);font-size: 19px”>Aisha is very happy that her parents, uncle, aunt, and other family members are encouraging her work."
+        },
+        {
+          "text_type": "section_text",
+          "text": "But... will people like her pastries?</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "12"
+        }
+      ]
+    }
+  ]
+}

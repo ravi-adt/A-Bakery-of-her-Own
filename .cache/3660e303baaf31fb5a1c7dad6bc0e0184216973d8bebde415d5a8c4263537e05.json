@@ -1,0 +1,35 @@
+{
+  "reasoning": "The page contains one illustration with no visible embedded labels, one paragraph of body text, and a page number at the bottom. The visible paragraph in the image includes literal HTML-like span tags, so they are extracted as shown. Reading order is image first (no text), then paragraph, then page number.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=”font-size:19px”>Aisha follows her dream to start </span><span style=”font-size:19px”>a bakery of her own."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She observes her mother working in the kitchen and learns to make the best cakes."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She learns how to make various colors of icing from her aunt."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She also studies how things are arranged at the bakery at her school.</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "reasoning": "This page should remain a single section. It does not contain any activity, questions, or multiple distinct tasks. The page shows only sponsor text ('Principal sponsor HSBC' and 'Generously supported by HSBC') with a large logo on an otherwise blank page, which is best treated as a credits-style page. There is only one text group listed, and no need to split the page. The visible page number is 14. The background is white and the main text is black.",
+  "sections": [
+    {
+      "section_type": "credits",
+      "part_ids": [
+        "pg015_gp001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 14
+    }
+  ]
+}

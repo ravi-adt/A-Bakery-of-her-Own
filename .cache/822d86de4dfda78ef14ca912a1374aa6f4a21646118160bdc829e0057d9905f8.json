@@ -1,0 +1,15 @@
+{
+  "reasoning": "The page contains a single short reading passage and one supporting illustration. There are no activity instructions, no questions, and no multiple separate tasks, so the default rule applies: keep the whole page as one section. The visual layout shows 1 paragraph of text and 1 image together on the same page, which fits a single reading section with one image. The visible page number is 12.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg013_gp001",
+        "pg013_im001"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": 12
+    }
+  ]
+}

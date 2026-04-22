@@ -1,0 +1,23 @@
+{
+  "reasoning": "This page is not an activity page. It contains publisher/program information, original story credits, licensing details, and contributor information, all presented as one continuous informational page. There are no learner instructions, no questions, no answer options, and no separate exercises to split. Although the content includes several visually separated paragraphs and a license icon, they all belong to the same credits-style page. So the whole page should remain a single section classified as credits.",
+  "sections": [
+    {
+      "section_type": "credits",
+      "part_ids": [
+        "pg016_gp001",
+        "pg016_gp002",
+        "pg016_gp003",
+        "pg016_gp004",
+        "pg016_gp005",
+        "pg016_gp006",
+        "pg016_gp007",
+        "pg016_gp008",
+        "pg016_gp009",
+        "pg016_gp010"
+      ],
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "page_number": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "reasoning": "The page contains an illustration with some visible text labels/numbers, a block of narrative text, and a page number at the bottom. The visible overlay text shown beneath the illustration is extracted as body text exactly as visible, including the markup-like characters and <space> token. Small readable labels inside the illustration include price tags and partial chalkboard text.",
+  "groups": [
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "10"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "20"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "25"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "25"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "2 scoop"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "3 scoop"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "<span style=\"font-size: 19px\">“If I had more money, I could also buy as much good food as I want!” Aisha thinks."
+        },
+        {
+          "text_type": "section_text",
+          "text": "To save more money, Aisha stops buying juice during the break period at school."
+        },
+        {
+          "text_type": "section_text",
+          "text": "This way everyday she starts saving 10<space> Rufiyaa, which she puts into a money jar.</span>"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "page_number",
+          "text": "3"
+        }
+      ]
+    }
+  ]
+}
